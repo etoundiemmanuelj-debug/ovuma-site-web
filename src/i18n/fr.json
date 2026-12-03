@@ -24,7 +24,7 @@
   "footer": {
     "download_title": "Téléchargez l'application Ovúmá",
     "download_subtitle": "Disponible gratuitement sur iOS et Android",
-    "about_text": "La première plateforme d'apprentissage des langues africaines. Reconnectez-vous à vos racines.",
+    "about_text": "L'application pour apprendre les langues du Cameroun, en commençant par l'ewondo. Reconnectez-vous à vos racines.",
     "navigation": "Navigation",
     "home": "Accueil",
     "about": "À propos",
@@ -43,7 +43,7 @@
     "badge": "Apprenez une langue africaine aujourd'hui",
     "title1": "(Re)connectez-vous",
     "title2": "à vos racines",
-    "description": "Découvrez l'ewondo, le bassa, le duala et plus encore. Une méthode ludique et interactive pour préserver notre héritage culturel.",
+    "description": "Commencez par l'ewondo, d'autres langues du Cameroun suivront. Une méthode ludique et interactive pour préserver notre héritage culturel.",
     "download_on": "Télécharger sur",
     "available_on": "Disponible sur",
     "compatibility": "Gratuit sur iPhone et Android",
@@ -130,7 +130,7 @@
     "steps": {
       "1": {
         "title": "Choisissez votre langue",
-        "desc": "Sélectionnez la langue africaine que vous souhaitez apprendre parmi nos langues disponibles : ewondo, duala, bassa, bamiléké et plus encore."
+        "desc": "Aujourd'hui, l'ewondo est disponible ; d'autres langues du Cameroun arrivent bientôt."
       },
       "2": {
         "title": "Suivez votre parcours",
@@ -147,22 +147,22 @@
     }
   },
   "testimonials": {
-    "badge": "Témoignages",
-    "title1": "Ils ont transformé",
-    "title2": "leur vie avec Ovúmá",
-    "description": "Les premiers retours de celles et ceux qui apprennent avec Ovúmá.",
+    "badge": "Sur TikTok",
+    "title1": "Ce que la communauté",
+    "title2": "nous dit",
+    "description": "Quelques commentaires laissés sous nos vidéos TikTok.",
     "items": {
       "1": {
-        "role": "Étudiante en sociologie",
-        "content": "Ovúmá m'a permis de renouer avec mes racines béti. Les leçons sont captivantes et la communauté est incroyablement bienveillante. Je peux enfin parler avec ma grand-mère dans sa langue maternelle !"
+        "role": "Commentaire TikTok",
+        "content": "Merci pour tout ce que vous faites pour notre culture. 💖"
       },
       "2": {
-        "role": "Entrepreneur",
-        "content": "En tant que chef d'entreprise, je comprends l'importance de nos langues locales. Ovúmá est l'outil parfait pour les transmettre à mes enfants tout en s'amusant."
+        "role": "Commentaire TikTok",
+        "content": "Quelle émotion !!! Merci, et surtout beaucoup de courage. Ces contes ont bercé mon enfance 🥰"
       },
       "3": {
-        "role": "Professeure de français",
-        "content": "L'approche pédagogique d'Ovúmá est remarquable. Mes élèves adorent apprendre le duala et l'ewondo grâce aux exercices interactifs et aux histoires culturelles."
+        "role": "Commentaire TikTok",
+        "content": "Félicitations ! Notre civilisation, notre identité. 💯"
       }
     }
   },
@@ -359,12 +359,12 @@
           {
             "id": "q1",
             "question": "Qu'est-ce qu'Ovúmá ?",
-            "answer": "Ovúmá est la première plateforme mobile d'apprentissage des langues africaines. Notre mission est de préserver et promouvoir les langues locales comme l'ewondo, le duala, le bassa, le bamiléké et bien d'autres, en rendant leur apprentissage accessible, ludique et efficace."
+            "answer": "Ovúmá est une application mobile d'apprentissage des langues du Cameroun. Notre mission est de préserver et promouvoir nos langues, en commençant par l'ewondo, en rendant leur apprentissage accessible, ludique et efficace."
           },
           {
             "id": "q2",
             "question": "Quelles langues puis-je apprendre avec Ovúmá ?",
-            "answer": "Actuellement, Ovúmá propose l'apprentissage de plusieurs langues africaines majeures : ewondo, duala, bassa, bamiléké (variantes fe'fe', ghomala', medumba), fulfulde, beti, et basaa. Nous ajoutons régulièrement de nouvelles langues basées sur la demande de notre communauté."
+            "answer": "Aujourd'hui, Ovúmá propose l'ewondo. Les autres langues béti-fang (etón, bulu, fang, ñtúmu) puis d'autres grandes langues du Cameroun arriveront progressivement, en priorité selon la demande de notre communauté."
           },
           {
             "id": "q3",
@@ -561,8 +561,8 @@
     },
     "mentions": {
       "title": "Mentions Légales",
-      "last_update": "Dernière mise à jour : 7 novembre 2026",
-      "content": "<h2 style='font-family: var(--font-heading)'>1. Éditeur</h2>\n<p>Le site <strong>ovuma.org</strong> et l'application mobile <strong>Ovúmá</strong> (apprentissage des langues du Cameroun) sont édités par :</p>\n<ul>\n<li><strong>Joseph Emmanuel Etoundi Alloh</strong>, entrepreneur individuel</li>\n<li>Adresse : Rue Eto'o, Bonamoussadi, Douala, Cameroun</li>\n<li>E-mail : <a href='mailto:contact@ovuma.org'>contact@ovuma.org</a></li>\n<li>Téléphone : <a href='tel:+237697765352'>+237 697 765 352</a></li>\n</ul>\n<p><strong>Directeur de la publication :</strong> Joseph Emmanuel Etoundi Alloh.</p>\n<h2 style='font-family: var(--font-heading)'>2. Hébergement</h2>\n<p><strong>Site web :</strong> Netlify, Inc. - 512 2nd Street, FL2, San Francisco, CA 94107, États-Unis - <a href='https://www.netlify.com' target='_blank' rel='noopener noreferrer'>www.netlify.com</a></p>\n<p><strong>Application (serveurs et données) :</strong> Vercel Inc. - 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis - <a href='https://vercel.com' target='_blank' rel='noopener noreferrer'>vercel.com</a>. Base de données : Neon. Stockage de fichiers : Vercel Blob.</p>\n<p>L'application est distribuée sur Google Play (Google LLC) et sur l'App Store (Apple Inc.), selon les conditions propres à chaque plateforme.</p>\n<h2 style='font-family: var(--font-heading)'>3. Propriété intellectuelle</h2>\n<p>Le nom et la marque Ovúmá, le logo, les illustrations, le design, ainsi que les contenus pédagogiques (textes, enregistrements audio, exercices, traductions) sont la propriété de l'éditeur ou de ses partenaires, sauf mention contraire.</p>\n<p>Toute reproduction, représentation, modification ou exploitation, totale ou partielle, sans autorisation écrite préalable est interdite.</p>\n<h2 style='font-family: var(--font-heading)'>4. Données personnelles</h2>\n<p>Les traitements de données sont réalisés conformément à la loi n° 2024/017 du 23 décembre 2024 relative à la protection des données à caractère personnel au Cameroun. Le responsable de traitement est l'éditeur indiqué ci-dessus.</p>\n<p><strong>Sur ce site</strong>, nous collectons uniquement :</p>\n<ul>\n<li>les informations que vous saisissez dans les formulaires (contact, inscription à la bêta, newsletter) : nom ou prénom, adresse e-mail, message, système de votre téléphone. Elles sont transmises via Netlify Forms et servent uniquement à vous répondre ou à vous informer d'Ovúmá ;</li>\n<li>des statistiques de fréquentation (Google Analytics), seulement si vous les acceptez dans le bandeau cookies.</li>\n</ul>\n<p>Ces données sont conservées au plus 3 ans après notre dernier échange, puis supprimées. Certains prestataires étant établis aux États-Unis, des données peuvent y être hébergées.</p>\n<p>Vous disposez d'un droit d'accès, de rectification, d'effacement et d'opposition. Écrivez-nous à <a href='mailto:contact@ovuma.org'>contact@ovuma.org</a>. Vous pouvez aussi saisir l'Autorité de protection des données à caractère personnel.</p>\n<p>Les données traitées par l'application sont détaillées dans notre <a href='/politique-de-confidentialite'>politique de confidentialité</a>. Pour supprimer votre compte : <a href='/supprimer-compte'>supprimer mon compte</a>.</p>\n<h2 style='font-family: var(--font-heading)'>5. Cookies</h2>\n<p>Le site n'utilise aucun cookie publicitaire. Les cookies de mesure d'audience de Google Analytics (Google LLC) ne sont déposés qu'après votre accord, donné dans le bandeau affiché à votre première visite ; ils sont conservés au plus 13 mois. Vous pouvez changer d'avis à tout moment avec le lien « Gérer les cookies » en bas de page.</p>\n<p>Dans l'application, certaines données techniques sont enregistrées sur votre appareil (connexion, progression, préférences) pour qu'elle fonctionne correctement.</p>\n<h2 style='font-family: var(--font-heading)'>6. Services tiers</h2>\n<p>Le site et l'application peuvent intégrer des services tiers : vidéos YouTube (Google LLC), notifications Firebase / Expo, réseaux sociaux. Leur utilisation est soumise à leurs propres conditions et politiques de confidentialité.</p>\n<h2 style='font-family: var(--font-heading)'>7. Responsabilité</h2>\n<p>Nous veillons à l'exactitude des contenus, sans pouvoir garantir l'absence totale d'erreurs. Le site et l'application sont fournis « en l'état » ; des interruptions peuvent survenir (maintenance, mise à jour, force majeure). Les liens vers d'autres sites n'engagent pas notre responsabilité quant à leur contenu.</p>\n<h2 style='font-family: var(--font-heading)'>8. Droit applicable</h2>\n<p>Les présentes mentions sont régies par le droit camerounais, notamment la loi n° 2010/021 du 21 décembre 2010 régissant le commerce électronique, la loi n° 2010/012 du 21 décembre 2010 relative à la cybersécurité et à la cybercriminalité, et la loi n° 2024/017 du 23 décembre 2024. En cas de litige, et à défaut d'accord amiable, les tribunaux de Douala sont compétents.</p>\n<h2 style='font-family: var(--font-heading)'>9. Contact</h2>\n<p><a href='mailto:contact@ovuma.org'>contact@ovuma.org</a> - <a href='tel:+237697765352'>+237 697 765 352</a></p>"
+      "last_update": "Dernière mise à jour : 3 décembre 2026",
+      "content": "<h2 style='font-family: var(--font-heading)'>1. Éditeur</h2>\n<p>Le site <strong>ovuma.org</strong> et l'application mobile <strong>Ovúmá</strong> (apprentissage des langues du Cameroun) sont édités par :</p>\n<ul>\n<li><strong>Ovúmá SARL</strong>, société à responsabilité limitée unipersonnelle</li>\n<li>RCCM : CM-DLA-01-2026-B13-01034</li>\n<li>Siège social : Douala, Cameroun</li>\n<li>Gérant : Joseph Emmanuel Etoundi Alloh</li>\n<li>Adresse : Rue Eto'o, Bonamoussadi, Douala, Cameroun</li>\n<li>E-mail : <a href='mailto:contact@ovuma.org'>contact@ovuma.org</a></li>\n<li>Téléphone : <a href='tel:+237697765352'>+237 697 765 352</a></li>\n</ul>\n<p><strong>Directeur de la publication :</strong> Joseph Emmanuel Etoundi Alloh.</p>\n<h2 style='font-family: var(--font-heading)'>2. Hébergement</h2>\n<p><strong>Site web :</strong> Netlify, Inc. - 512 2nd Street, FL2, San Francisco, CA 94107, États-Unis - <a href='https://www.netlify.com' target='_blank' rel='noopener noreferrer'>www.netlify.com</a></p>\n<p><strong>Application (serveurs et données) :</strong> Vercel Inc. - 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis - <a href='https://vercel.com' target='_blank' rel='noopener noreferrer'>vercel.com</a>. Base de données : Neon. Stockage de fichiers : Vercel Blob.</p>\n<p>L'application est distribuée sur Google Play (Google LLC) et sur l'App Store (Apple Inc.), selon les conditions propres à chaque plateforme.</p>\n<h2 style='font-family: var(--font-heading)'>3. Propriété intellectuelle</h2>\n<p>Le nom et la marque Ovúmá, le logo, les illustrations, le design, ainsi que les contenus pédagogiques (textes, enregistrements audio, exercices, traductions) sont la propriété de l'éditeur ou de ses partenaires, sauf mention contraire.</p>\n<p>Toute reproduction, représentation, modification ou exploitation, totale ou partielle, sans autorisation écrite préalable est interdite.</p>\n<h2 style='font-family: var(--font-heading)'>4. Données personnelles</h2>\n<p>Les traitements de données sont réalisés conformément à la loi n° 2024/017 du 23 décembre 2024 relative à la protection des données à caractère personnel au Cameroun. Le responsable de traitement est l'éditeur indiqué ci-dessus.</p>\n<p><strong>Sur ce site</strong>, nous collectons uniquement :</p>\n<ul>\n<li>les informations que vous saisissez dans les formulaires (contact, inscription à la bêta, newsletter) : nom ou prénom, adresse e-mail, message, système de votre téléphone. Elles sont transmises via Netlify Forms et servent uniquement à vous répondre ou à vous informer d'Ovúmá ;</li>\n<li>des statistiques de fréquentation (Google Analytics), seulement si vous les acceptez dans le bandeau cookies.</li>\n</ul>\n<p>Ces données sont conservées au plus 3 ans après notre dernier échange, puis supprimées. Certains prestataires étant établis aux États-Unis, des données peuvent y être hébergées.</p>\n<p>Vous disposez d'un droit d'accès, de rectification, d'effacement et d'opposition. Écrivez-nous à <a href='mailto:contact@ovuma.org'>contact@ovuma.org</a>. Vous pouvez aussi saisir l'Autorité de protection des données à caractère personnel.</p>\n<p>Les données traitées par l'application sont détaillées dans notre <a href='/politique-de-confidentialite'>politique de confidentialité</a>. Pour supprimer votre compte : <a href='/supprimer-compte'>supprimer mon compte</a>.</p>\n<h2 style='font-family: var(--font-heading)'>5. Cookies</h2>\n<p>Le site n'utilise aucun cookie publicitaire. Les cookies de mesure d'audience de Google Analytics (Google LLC) ne sont déposés qu'après votre accord, donné dans le bandeau affiché à votre première visite ; ils sont conservés au plus 13 mois. Vous pouvez changer d'avis à tout moment avec le lien « Gérer les cookies » en bas de page.</p>\n<p>Dans l'application, certaines données techniques sont enregistrées sur votre appareil (connexion, progression, préférences) pour qu'elle fonctionne correctement.</p>\n<h2 style='font-family: var(--font-heading)'>6. Services tiers</h2>\n<p>Le site et l'application peuvent intégrer des services tiers : vidéos YouTube (Google LLC), notifications Firebase / Expo, réseaux sociaux. Leur utilisation est soumise à leurs propres conditions et politiques de confidentialité.</p>\n<h2 style='font-family: var(--font-heading)'>7. Responsabilité</h2>\n<p>Nous veillons à l'exactitude des contenus, sans pouvoir garantir l'absence totale d'erreurs. Le site et l'application sont fournis « en l'état » ; des interruptions peuvent survenir (maintenance, mise à jour, force majeure). Les liens vers d'autres sites n'engagent pas notre responsabilité quant à leur contenu.</p>\n<h2 style='font-family: var(--font-heading)'>8. Droit applicable</h2>\n<p>Les présentes mentions sont régies par le droit camerounais, notamment la loi n° 2010/021 du 21 décembre 2010 régissant le commerce électronique, la loi n° 2010/012 du 21 décembre 2010 relative à la cybersécurité et à la cybercriminalité, et la loi n° 2024/017 du 23 décembre 2024. En cas de litige, et à défaut d'accord amiable, les tribunaux de Douala sont compétents.</p>\n<h2 style='font-family: var(--font-heading)'>9. Contact</h2>\n<p><a href='mailto:contact@ovuma.org'>contact@ovuma.org</a> - <a href='tel:+237697765352'>+237 697 765 352</a></p>"
     },
     "delete_account": {
       "title": "Supprimer votre compte Ovúmá",

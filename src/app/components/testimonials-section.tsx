@@ -1,29 +1,12 @@
 import { motion } from "motion/react";
-import { Star, Quote } from "lucide-react";
+import { Quote } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
+// Commentaires réels laissés sous les vidéos TikTok d'Ovúmá (pseudos tels qu'affichés sur TikTok).
 const testimonials = [
-  {
-    name: "Amina Ndiaye",
-    roleKey: "testimonials.items.1.role",
-    location: "Yaoundé",
-    contentKey: "testimonials.items.1.content",
-    rating: 5,
-  },
-  {
-    name: "Jean-Paul Mbida",
-    roleKey: "testimonials.items.2.role",
-    location: "Douala",
-    contentKey: "testimonials.items.2.content",
-    rating: 5,
-  },
-  {
-    name: "Marie Foko",
-    roleKey: "testimonials.items.3.role",
-    location: "Bamenda",
-    contentKey: "testimonials.items.3.content",
-    rating: 5,
-  },
+  { name: "Rosario", roleKey: "testimonials.items.1.role", contentKey: "testimonials.items.1.content" },
+  { name: "lilisa jolie", roleKey: "testimonials.items.2.role", contentKey: "testimonials.items.2.content" },
+  { name: "Éric Gauthier Aboghe", roleKey: "testimonials.items.3.role", contentKey: "testimonials.items.3.content" },
 ];
 
 export function TestimonialsSection() {
@@ -71,22 +54,15 @@ export function TestimonialsSection() {
                 <Quote className="text-primary" size={20} />
               </div>
 
-              {/* Étoiles */}
-              <div className="flex gap-1 mb-4">
-                {[...Array(testimonial.rating)].map((_, i) => (
-                  <Star key={i} size={18} className="fill-secondary text-secondary" />
-                ))}
-              </div>
-
               {/* Contenu */}
-              <p className="text-muted-foreground leading-relaxed mb-6">
+              <p className="text-muted-foreground leading-relaxed mb-6 pr-14">
                 "{t(testimonial.contentKey)}"
               </p>
 
               {/* Profil */}
               <div className="flex items-center gap-3 pt-4 border-t border-border">
                 <div aria-hidden="true" className="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center flex-shrink-0 text-xl font-semibold" style={{ fontFamily: "var(--font-heading)" }}>
-                  {testimonial.name.split(" ").map((w) => w[0]).slice(0, 2).join("")}
+                  {testimonial.name.split(" ").map((w) => w[0]).slice(0, 2).join("").toUpperCase()}
                 </div>
                 <div className="flex-1 min-w-0">
                   <div className="font-bold truncate" style={{ fontFamily: 'var(--font-heading)' }}>
@@ -94,9 +70,6 @@ export function TestimonialsSection() {
                   </div>
                   <div className="text-sm text-muted-foreground truncate">
                     {t(testimonial.roleKey)}
-                  </div>
-                  <div className="text-xs text-muted-foreground">
-                    📍 {testimonial.location}
                   </div>
                 </div>
               </div>
