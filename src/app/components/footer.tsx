@@ -157,8 +157,8 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-2">
                 <Mail size={18} className="text-secondary flex-shrink-0 mt-1" />
-                <a href="mailto:contact@ovuma.org" className="text-background/80 hover:text-secondary transition-colors">
-                  contact@ovuma.org
+                <a href="mailto:etoundiemmanuelj@gmail.com" className="text-background/80 hover:text-secondary transition-colors">
+                  etoundiemmanuelj@gmail.com
                 </a>
               </li>
               <li className="flex items-start gap-2">

@@ -131,10 +131,10 @@ export function ContactPage() {
                     <div>
                       <h3 className="font-semibold mb-1">Email</h3>
                       <a 
-                        href="mailto:contact@ovuma.org"
+                        href="mailto:etoundiemmanuelj@gmail.com"
                         className="text-muted-foreground hover:text-primary transition-colors"
                       >
-                        contact@ovuma.org
+                        etoundiemmanuelj@gmail.com
                       </a>
                       <p className="text-sm text-muted-foreground mt-1">
                         {t('contact_page.info.email_subtitle')}
